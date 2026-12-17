@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galatasaray SK — Tarihçe, Değerler ve Başarılar (1905–2026)</title>
+  <style>
+    :root {
+      --gs-red: #a90432;
+      --gs-red-dark: #7a0224;
+      --gs-gold: #fdb912;
+      --gs-gold-soft: #fff6dc;
+      --bg: #f7f7f9;
+      --surface: #ffffff;
+      --text: #18191c;
+      --muted: #555b66;
+      --border: #e5e7eb;
+      --radius: 14px;
+      --shadow: 0 8px 24px rgba(24, 25, 28, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* Üst Menü */
+    header.site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(122, 2, 36, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 3px solid var(--gs-gold);
+      color: #fff;
+    }
+
+    .nav-wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 0.02em;
+    }
+
+    .crest-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gs-red) 50%, var(--gs-gold) 50%);
+      border: 2px solid #fff;
+      display: grid;
+      place-items: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #fff;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+    }
+
+    nav.main-nav {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+
+    nav.main-nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      padding: 0.4rem 0.75rem;
+      border-radius: 8px;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    nav.main-nav a:hover {
+      background: rgba(253, 185, 18, 0.2);
+      color: var(--gs-gold);
+    }
+
+    /* Hero Bölümü */
+    .hero {
+      background: linear-gradient(125deg, var(--gs-red-dark) 0%, var(--gs-red) 58%, #c91244 100%);
+      color: #fff;
+      padding: 3.5rem 1.25rem 3rem;
+      border-bottom: 4px solid var(--gs-gold);
+    }
+
+    .hero-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: rgba(253, 185, 18, 0.18);
+      border: 1px solid var(--gs-gold);
+      color: var(--gs-gold);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 3.8vw, 2.9rem);
+      line-height: 1.18;
+      margin-bottom: 1rem;
+      font-weight: 800;
+    }
+
+    .hero p {
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 1.03rem;
+      margin-bottom: 1.5rem;
+      max-width: 60ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.65rem 1.15rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-gold {
+      background: var(--gs-gold);
+      color: #18191c;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+    }
+
+    .hero-card {
+      background: rgba(0, 0, 0, 0.24);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius);
+      padding: 1.4rem;
+    }
+
+    .hero-card blockquote {
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--gs-gold);
+      margin-bottom: 0.65rem;
+    }
+
+    .hero-card cite {
+      display: block;
+      font-style: normal;
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    /* Ana Kapsayıcı */
+    main {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 2.25rem 1.25rem 3.5rem;
+    }
+
+    .section {
+      margin-bottom: 3rem;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.55rem;
+    }
+
+    .section-head h2 {
+      font-size: 1.55rem;
+      color: var(--gs-red-dark);
+    }
+
+    .section-head span {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* İstatistik Kartları */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+    }
+
+    .stat-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--gs-red);
+      border-radius: var(--radius);
+      padding: 1.15rem;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-box:nth-child(even) {
+      border-top-color: var(--gs-gold);
+    }
+
+    .stat-num {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--gs-red-dark);
+      line-height: 1.15;
+    }
+
+    .stat-label {
+      font-weight: 600;
+      margin-top: 0.25rem;
+      font-size: 0.96rem;
+    }
+
+    .stat-sub {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-top: 0.2rem;
+    }
+
+    /* Tarihçe Kronolojisi */
+    .timeline {
+      position: relative;
+      padding-left: 1.5rem;
+      border-left: 3px solid var(--gs-red);
+    }
+
+    .timeline-item {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.1rem 1.25rem;
+      margin-bottom: 1rem;
+      box-shadow: var(--shadow);
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -1.96rem;
+      top: 1.35rem;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: var(--gs-gold);
+      border: 3px solid var(--gs-red);
+    }
+
+    .year-pill {
+      display: inline-block;
+      background: var(--gs-gold-soft);
+      color: var(--gs-red-dark);
+      border: 1px solid var(--gs-gold);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 0.15rem 0.6rem;
+      border-radius: 999px;
+      margin-bottom: 0.4rem;
+    }
+
+    .timeline-item h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .timeline-item p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Etkileşimli Sekmeler */
+    .tabs {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+
+    .tab-btn {
+      padding: 0.55rem 1rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--gs-red);
+      color: #fff;
+      border-color: var(--gs-red);
+    }
+
+    .tab-panel {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.4rem;
+      box-shadow: var(--shadow);
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin-top: 0.75rem;
+    }
+
+    .info-card {
+      background: #fafafa;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+    }
+
+    .info-card h4 {
+      color: var(--gs-red-dark);
+      margin-bottom: 0.35rem;
+      font-size: 1rem;
+    }
+
+    .info-card p, .info-card li {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .info-card ul {
+      padding-left: 1.1rem;
+    }
+
+    /* Tablo */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.5rem;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.7rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: #f3f4f6;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    footer {
+      background: #141518;
+      color: #d1d5db;
+      padding: 2rem 1.25rem;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: var(--gs-gold);
+    }
+
+    @media (max-width: 820px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <span class="crest-badge">GS</span>
+        <span>GALATASARAY SK · 1905</span>
+      </a>
+      <nav class="main-nav" aria-label="Ana Menü">
+        <a href="#ozet">Genel Bakış</a>
+        <a href="#tarihce">Tarihçe</a>
+        <a href="#detaylar">Kulüp &amp; Başarılar</a>
+        <a href="#guncel">2026–27 Durumu</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="top" class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-tag">Kuruluş: Ekim 1905 · Galatasaray Lisesi</span>
+        <h1>Sarı-Kırmızının Yüzyılı Aşan Hikâyesi</h1>
+        <p>
+          Ali Sami Yen ve arkadaşlarının Galatasaray Lisesi sıralarında başlattığı spor serüveni;
+          Türkiye'nin ilk Avrupa kupası zaferlerinden Süper Lig'deki 26 şampiyonluğa uzanan
+          köklü bir kurum kültürüne dönüştü.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#tarihce">Tarihçeyi İncele</a>
+          <a class="btn btn-outline" href="#detaylar">Kulüp Bilgileri</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <blockquote>
+          "Maksadımız İngilizler gibi toplu halde oynamak, bir renge ve isme malik olmak ve Türk olmayan takımları yenmek."
+        </blockquote>
+        <cite>— Ali Sami Yen, Kurucu Başkan (1905)</cite>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- Özet İstatistikler -->
+    <section id="ozet" class="section">
+      <div class="section-head">
+        <h2>Öne Çıkan Kilometre Taşları</h2>
+        <span>Tarihsel &amp; Güncel Özet</span>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-num">1905</div>
+          <div class="stat-label">Kuruluş Yılı</div>
+          <div class="stat-sub">Galatasaray Sultanisi / Lisesi</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">26</div>
+          <div class="stat-label">Süper Lig Şampiyonluğu</div>
+          <div class="stat-sub">2025–26 sezonu ile üst üste 4. kez</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">2000</div>
+          <div class="stat-label">Avrupa Çifte Kupası</div>
+          <div class="stat-sub">UEFA Kupası &amp; UEFA Süper Kupa</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">52.000+</div>
+          <div class="stat-label">RAMS Park Kapasitesi</div>
+          <div class="stat-sub">Ali Sami Yen Spor Kompleksi</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tarihçe -->
+    <section id="tarihce" class="section">
+      <div class="section-head">
+        <h2>Galatasaray Tarihçesi</h2>
+        <span>1905'ten Günümüze</span>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="year-pill">1905</span>
+          <h3>Kuruluş ve İlk Adımlar</h3>
+          <p>
+            Galatasaray Sultanisi öğrencisi Ali Sami Yen önderliğinde Asım Tevfik Sonumut, Emin Bülent
+            Serdaroğlu, Celal İbrahim, Bekir Sıtkı Bircan ve arkadaşları kulübü kurdu. İlk yıllarda
+            kırmızı-beyaz olan renkler, zamanla tutkuyu simgeleyen kırmızı ve yükselen başarıyı temsil eden
+            sarı ile birleşerek bugünkü sarı-kırmızı kimliğine kavuştu.
+          </p>
+        </article>
+
+        <article class="timeline-item">
+          <span class="year-pill">1905–1923</span>
+          <h3>İstanbul Ligi ve Çok Sporlu Kimlik</h3>
+          <p>
+            Futbolun yanı sıra kürek, atletizm, sutopu ve basketbol gibi branşlarla büyüyen kulüp,
+            Osmanlı'dan Cumhuriyet'e geçiş döneminde Türk sporunun öncü kurumlarından biri oldu ve
+            İstanbul Ligi'nde erken dönem şampiyonluklar kazandı.
+          </p>
+        </article>
+
+        <article class="timeline-item">
+          <span class="year-pill">1959 &amp; Metin Oktay Dönemi</span>
+          <h3>Profesyonel Lig ve "Taçsız Kral"</h3>
+          <p>
+            1959'da başlayan Millî Lig döneminde Metin Oktay'ın golleriyle özdeşleşen Galatasaray,
+            taraftar kültürünü ve tribün coşkusunu pekiştirdi.
+          </p>
+        </article>
+
+        <article class="timeline-item">
+          <span class="year-pill">1988–1989</span>
+          <h3>Şampiyon Kulüpler Kupası Yarı Finali</h3>
+          <p>
+            Avrupa kupalarında kalıcı başarıların kapısını aralayan bu sezonda sarı-kırmızılı ekip,
+            Şampiyon Kulüpler Kupası'nda yarı finale yükselerek Türk futbolunda yeni bir eşik aştı.
+          </p>
+        </article>
+
+        <article class="timeline-item">
+          <span class="year-pill">1996–2000</span>
+          <h3>Dört Yıllık Hanedan ve Avrupa Zirvesi</h3>
+          <p>
+            1996–2000 arasında üst üste dört lig şampiyonluğu yaşayan Galatasaray, 17 Mayıs 2000'de
+            Kopenhag'da Arsenal'i penaltılarla mağlup ederek UEFA Kupası'nı, ardından Monaco'da Real
+            Madrid'i yenerek UEFA Süper Kupa'yı kazandı.
+          </p>
+        </article>
+
+        <article class="timeline-item">
+          <span class="year-pill">2011–2026</span>
+          <h3>Seyrantepe'den 26. Şampiyonluğa</h3>
+          <p>
+            2011'de Seyrantepe'deki yeni stadyumuna taşınan kulüp, hem iç sahada hem Avrupa'da iddialı
+            kadrolar kurdu. Okan Buruk yönetiminde yakalanan seriyle 2025–26 sezonunda üst üste
+            dördüncü, toplamda 26. Süper Lig şampiyonluğuna ulaştı.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sekmeli Detaylar -->
+    <section id="detaylar" class="section">
+      <div class="section-head">
+        <h2>Kulüp Hakkında Detaylı Bilgiler</h2>
+        <span>Sekmeler Arasında Geçiş Yapın</span>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="kimlik">Kulüp Kimliği &amp; Tesisler</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="kupa">Başarılar &amp; Rekorlar</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="kultur">Kültür &amp; Branşlar</button>
+      </div>
+
+      <div id="kimlik" class="tab-panel active" role="tabpanel">
+        <h3>Kurumsal Yapı ve Mekanlar</h3>
+        <div class="info-grid">
+          <div class="info-card">
+            <h4>Renkler ve Sembol</h4>
+            <p>
+              Sarı ve kırmızı renkler; 1908'de Gültepe'de çekilen bir fotoğraftan esinlenerek seçildi.
+              Kulübün simgesi "Aslan"dır.
+            </p>
+          </div>
+          <div class="info-card">
+            <h4>Ali Sami Yen Spor Kompleksi RAMS Park</h4>
+            <p>
+              İstanbul Sarıyer / Seyrantepe'de yer alan stadyum, yüksek ses atmosferi ve modern
+              altyapısıyla iç saha maçlarına ev sahipliği yapar.
+            </p>
+          </div>
+          <div class="info-card">
+            <h4>Galatasaray Adası ve Lisesi Bağı</h4>
+            <p>
+              Boğaz'daki Galatasaray Adası sosyal yaşamın ve kulüp buluşmalarının önemli merkezlerinden
+              biridir; Galatasaray Lisesi ile tarihi bağ sürer.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div id="kupa" class="tab-panel" role="tabpanel">
+        <h3>Öne Çıkan Kupalar ve İstatistikler</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Organizasyon</th>
+              <th>Öne Çıkan Başarı / Not</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Trendyol Süper Lig</td>
+              <td>26 şampiyonluk (2025–26 dahil üst üste 4 şampiyonluk serisi)</td>
+            </tr>
+            <tr>
+              <td>UEFA Kupası</td>
+              <td>2000 şampiyonluğu (Türk kulüplerinin ilk Avrupa kupası)</td>
+            </tr>
+            <tr>
+              <td>UEFA Süper Kupa</td>
+              <td>2000 şampiyonluğu</td>
+            </tr>
+            <tr>
+              <td>Ziraat Türkiye Kupası &amp; Süper Kupa</td>
+              <td>Yerel kupa organizasyonlarında çok sayıda şampiyonluk</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="kultur" class="tab-panel" role="tabpanel">
+        <h3>Çok Branşlı Spor Kulübü</h3>
+        <div class="info-grid">
+          <div class="info-card">
+            <h4>Amatör ve Olimpik Branşlar</h4>
+            <ul>
+              <li>Erkek ve Kadın Basketbol</li>
+              <li>Erkek ve Kadın Voleybol</li>
+              <li>Kürek, Yüzme, Sutopu ve Atletizm</li>
+              <li>Tekerlekli Sandalye Basketbol</li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h4>Taraftar Kültürü</h4>
+            <p>
+              "UltrAslan" başta olmak üzere geniş taraftar kitlesi, marşları ve koreografileriyle
+              kulüp kültürünün ayrılmaz bir parçasıdır.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Güncel Sezon Durumu -->
+    <section id="guncel" class="section">
+      <div class="section-head">
+        <h2>2026–27 Sezonu Notları</h2>
+        <span>Güncel Görünüm</span>
+      </div>
+      <div class="info-grid">
+        <div class="info-card">
+          <h4>Lig ve Avrupa Yolculuğu</h4>
+          <p>
+            2025–26 sezonunu şampiyon tamamlayan Galatasaray, 2026–27 sezonunda hem Süper Lig'de
+            üst üste beşinci şampiyonluk hedefiyle hem de UEFA Şampiyonlar Ligi lig aşamasında
+            mücadelesini sürdürüyor.
+          </p>
+        </div>
+        <div class="info-card">
+          <h4>Yaklaşan Maçlar (Aralık 2026 – Ocak 2027)</h4>
+          <ul>
+            <li><strong>19 Aralık 2026:</strong> Galatasaray – Alanyaspor (Süper Lig)</li>
+            <li><strong>23 Aralık 2026:</strong> Galatasaray – Muş Spor Kulübü (Türkiye Kupası)</li>
+            <li><strong>4 Ocak 2027:</strong> Galatasaray – Konyaspor (Turkcell Süper Kupa Yarı Final)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      <strong>Galatasaray Spor Kulübü (1905)</strong> — Tarihçe ve Genel Bilgi Tanıtım Sayfası
+    </p>
+  </footer>
+
+  <script>
+    const tabButtons = document.querySelectorAll(".tab-btn");
+    const tabPanels = document.querySelectorAll(".tab-panel");
+
+    tabButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const targetId = btn.dataset.tab;
+
+        tabButtons.forEach((b) => {
+          b.classList.remove("active");
+          b.setAttribute("aria-selected", "false");
